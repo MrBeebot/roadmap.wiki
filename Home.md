@@ -1,1 +1,1 @@
-Welcome to the roadmap wiki!
+![](http://billygalyean.com/images/squirrel.jpg)
