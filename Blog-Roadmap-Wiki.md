@@ -2,3 +2,5 @@ Also known as the _QuickStart Guide_, the roadmap is intended to improve the acc
 
 ***
   Designed by SS, the implementation has been executed by KD with assistance from JT and BG. 
+
+[Roadmap at the RFID Insider Blog](https://blog.atlasrfidstore.com/testtesttesttest/)
